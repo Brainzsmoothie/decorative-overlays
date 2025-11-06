@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "cute-frieren-by-v0-4409bldpb6sb1-3932599025.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
